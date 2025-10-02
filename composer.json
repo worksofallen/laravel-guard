@@ -1,0 +1,24 @@
+{
+    "name": "worksofallen/laravel-guard",
+    "description": "Laravel package to guard against unlicensed domains.",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Worksofallen\\LaravelGuard\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.2",
+        "illuminate/support": "^10.0||^11.0||^12.0"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Worksofallen\\LaravelGuard\\LaravelGuardServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
