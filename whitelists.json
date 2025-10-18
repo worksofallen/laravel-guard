@@ -1,4 +1,5 @@
 [
     "hastyph-api-staging-ecs-alb-779235904.ap-southeast-1.elb.amazonaws.com",
-    "api-staging.hastyph.com"
+    "api-staging.hastyph.com",
+    "api.hastyph.com"
 ]

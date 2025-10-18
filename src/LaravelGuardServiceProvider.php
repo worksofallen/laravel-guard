@@ -21,6 +21,11 @@ class LaravelGuardServiceProvider extends ServiceProvider
             __DIR__ . '/../config/laravel-guard.php' => config_path('laravel-guard.php'),
         ], 'config');
 
+        // Publish migrations
+        $this->publishes([
+            __DIR__ . '/../database/migrations/' => database_path('migrations'),
+        ], 'laravel-guard-migrations');
+
         // Register Artisan commands
         if ($this->app->runningInConsole()) {
             $this->commands([
