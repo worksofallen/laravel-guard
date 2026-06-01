@@ -59,7 +59,7 @@ trait AuditableTrait
                 $value = $this->transformAuditValue($key, $value);
             }
 
-            $auditModel::create([
+            $auditModel::unguarded([
                 'morphable_id'        => $this->id,
                 'morphable_type'      => $this->getMorphClass(),
                 'variable'            => $variable,
@@ -105,7 +105,7 @@ trait AuditableTrait
                 $value = $this->transformAuditValue($key, $value);
             }
 
-            $auditModel::create([
+            $auditModel::unguarded([
                 'morphable_id'        => $this->id,
                 'morphable_type'      => $this->getMorphClass(),
                 'variable'            => $variable,
@@ -159,7 +159,7 @@ trait AuditableTrait
                     $oldValue = $model->transformAuditValue($key, $oldValue);
                 }
 
-                $auditModel::create([
+                $auditModel::unguarded([
                     'morphable_id'        => $model->id,
                     'morphable_type'      => $model->getMorphClass(),
                     'variable'            => $variable,

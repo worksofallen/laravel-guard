@@ -8,7 +8,19 @@ class AuditLog extends Model
 {
     protected $table = 'audit_logs';
     protected $primaryKey = 'id';
-    protected $guarded = [];
+
+    protected $fillable = [
+        'morphable_id',
+        'morphable_type',
+        'variable',
+        'action',
+        'from',
+        'to',
+        'created_byable_id',
+        'created_byable_type',
+        'module',
+        'remarks',
+    ];
 
     protected function serializeDate(\DateTimeInterface $date): string
     {
